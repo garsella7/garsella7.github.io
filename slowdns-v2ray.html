@@ -15,9 +15,15 @@
 </div>
 
 <div class="dropdown" id="dropdown">
-  <a href="index.html">Mode SSH SlowDNS</a>
-  <a href="slowdns-v2ray.html" class="aktif">Mode V2Ray SlowDNS</a>
-  <a href="darktunnel.html">DarkTunnel Mode Proxy</a>
+  <button class="grup" onclick="toggleSub('sub-hc')">HTTP Custom ▾</button>
+  <div class="submenu tampil" id="sub-hc">
+    <a href="index.html">Mode SSH SlowDNS</a>
+    <a href="slowdns-v2ray.html" class="aktif">Mode V2Ray SlowDNS</a>
+  </div>
+  <button class="grup" onclick="toggleSub('sub-dt')">DarkTunnel ▾</button>
+  <div class="submenu" id="sub-dt">
+    <a href="darktunnel.html">Mode Proxy</a>
+  </div>
 </div>
 
 <h1>CARA PASANG AKUN V2RAY SLOWDNS<br>DI HTTP CUSTOM</h1>
@@ -95,6 +101,9 @@ Kalau gagal, cek lagi NS dan Kunci publiknya, biasanya salah copy / kepotong. Pa
 <script>
 function toggleMenu(){
   document.getElementById('dropdown').classList.toggle('tampil');
+}
+function toggleSub(id){
+  document.getElementById(id).classList.toggle('tampil');
 }
 window.onscroll=function(){
   document.getElementById('keatas').classList.toggle('tampil', window.scrollY>300);
