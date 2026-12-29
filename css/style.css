@@ -1,0 +1,145 @@
+/* =========================================
+   STYLE.CSS - Tutorial Id Garsell
+   ========================================= */
+
+/* --- Halaman dasar --- */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8; /* abu muda di luar kotak */
+  margin: 0;
+  padding: 16px;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* --- Kotak putih utama --- */
+.wrap {
+  max-width: 640px;
+  margin: auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+/* --- Header: tulisan kiri, tombol ☰ kanan --- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.header b {
+  font-size: 16px;
+}
+.hamburger {
+  background: #0b6e4f; /* hijau utama */
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* --- Menu dropdown dari tombol ☰ --- */
+.dropdown {
+  display: none; /* sembunyi dulu */
+  background: #e8f3ee;
+  border: 1px solid #bfe3d2;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+.dropdown.tampil {
+  display: block; /* muncul kalau ☰ diklik */
+}
+.dropdown a {
+  display: block;
+  text-decoration: none;
+  color: #0b6e4f;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+}
+.dropdown a.aktif {
+  background: #0b6e4f; /* menu yang lagi dibuka */
+  color: #fff;
+}
+
+/* --- Judul --- */
+h1 {
+  font-size: 22px;
+  text-align: center;
+  margin: 0 0 8px;
+}
+.sub {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: 17px;
+  margin: 28px 0 8px;
+  color: #0b6e4f;
+}
+
+/* --- Gambar tutorial --- */
+img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin: 8px 0;
+}
+
+/* --- Daftar / list --- */
+ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+
+/* --- Kotak catatan kuning --- */
+.catatan {
+  background: #fff7e6;
+  border: 1px solid #ffd27d;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 28px;
+}
+
+/* --- Powered by Id Garsell --- */
+.footer {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+.footer b {
+  color: #0b6e4f;
+}
+
+/* --- Tombol merah ^ scroll ke atas --- */
+.keatas {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 8px;
+  background: #e53935;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25);
+  display: none; /* sembunyi dulu */
+  z-index: 99;
+}
+.keatas.tampil {
+  display: block; /* muncul kalau sudah scroll ke bawah */
+}
