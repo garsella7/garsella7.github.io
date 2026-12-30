@@ -15,15 +15,16 @@
 </div>
 
 <div class="dropdown" id="dropdown">
-  <button class="grup" onclick="toggleSub('sub-hc')">HTTP Custom ▾</button>
-  <div class="submenu tampil" id="sub-hc">
+  <details class="grup">
+    <summary>HTTP Custom</summary>
     <a href="index.html">Mode SSH SlowDNS</a>
     <a href="slowdns-v2ray.html" class="aktif">Mode V2Ray SlowDNS</a>
-  </div>
-  <button class="grup" onclick="toggleSub('sub-dt')">DarkTunnel ▾</button>
-  <div class="submenu" id="sub-dt">
+  </details>
+  <details class="grup" open>
+    <summary>DarkTunnel</summary>
     <a href="darktunnel.html">Mode Proxy</a>
-  </div>
+    <a href="darktunnel-ssl.html">Mode SSL</a>
+  </details>
 </div>
 
 <h1>CARA PASANG AKUN V2RAY SLOWDNS<br>DI HTTP CUSTOM</h1>
