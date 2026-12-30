@@ -5,20 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cara Pasang Akun SSH SlowDNS di HTTP Custom</title>
 <link rel="stylesheet" href="css/style.css">
+<script>
+document.documentElement.classList.add('gelap');
+try{
+  if(localStorage.getItem('tema')==='terang'){
+    document.documentElement.classList.remove('gelap');
+  }
+}catch(e){}
+</script>
 </head>
 <body>
 <div class="wrap">
 
 <div class="header">
   <b>Menu Tutorial</b>
-  <button class="hamburger" onclick="toggleMenu()">☰</button>
+  <div class="header-tombol">
+    <button class="tema" id="temaBtn" onclick="gantiTema()" aria-label="Mode gelap">🌙</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
 </div>
 
 <div class="dropdown" id="dropdown">
   <details class="grup">
     <summary>• HTTP Custom</summary>
     <a href="ssh-port80.html">- Mode Proky</a>
-    <a href="slowdns-ssh" class="aktif">- Mode SSH SlowDNS</a>
+    <a href="slowdns-ssh.html" class="aktif">- Mode SSH SlowDNS</a>
     <a href="slowdns-v2ray.html">- Mode V2Ray SlowDNS</a>
   </details>
   <details class="grup">
@@ -114,6 +125,16 @@ window.onscroll=function(){
 function keAtas(){
   window.scrollTo({top:0,behavior:'smooth'});
 }
+function aturIkonTema(){
+  var gelap=document.documentElement.classList.contains('gelap');
+  document.getElementById('temaBtn').textContent=gelap?'☀️':'🌙';
+}
+function gantiTema(){
+  var gelap=document.documentElement.classList.toggle('gelap');
+  try{ localStorage.setItem('tema', gelap?'gelap':'terang'); }catch(e){}
+  aturIkonTema();
+}
+aturIkonTema();
 </script>
 
 </body>
