@@ -1,0 +1,289 @@
+/* =========================================
+   STYLE.CSS - Tutorial Id Garsell
+   ========================================= */
+
+/* --- Halaman dasar --- */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 16px;
+  color: #222;
+  line-height: 1.6;
+  transition: background .25s, color .25s;
+}
+
+/* --- Kotak putih utama --- */
+.wrap {
+  max-width: 640px;
+  margin: auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08);
+  transition: background .25s;
+}
+
+/* --- Header --- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.header b { font-size: 16px; }
+.header-tombol {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.hamburger, .tema {
+  background: #0b6e4f;
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.tema { font-size: 20px; }
+
+/* --- Menu dropdown --- */
+.dropdown {
+  display: none;
+  background: #e8f3ee;
+  border: 1px solid #bfe3d2;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+.dropdown.tampil { display: block; }
+.dropdown a {
+  display: block;
+  text-decoration: none;
+  color: #0b6e4f;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+}
+.dropdown a.aktif {
+  background: #0b6e4f;
+  color: #fff;
+}
+
+/* --- Grup menu: HTTP Custom / DarkTunnel --- */
+.grup summary {
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0b6e4f;
+  list-style: none;
+  border-radius: 8px;
+}
+.grup summary::-webkit-details-marker { display: none; }
+.grup summary::after { content: "▾"; float: right; }
+.grup a { padding-left: 28px; font-weight: normal; }
+.grup a.aktif { font-weight: bold; }
+
+/* --- Judul --- */
+h1 {
+  font-size: 22px;
+  text-align: center;
+  margin: 0 0 8px;
+}
+.sub {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: 17px;
+  margin: 28px 0 8px;
+  color: #0b6e4f;
+}
+
+/* --- Gambar tutorial --- */
+img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin: 8px 0;
+}
+
+/* --- Daftar / list --- */
+ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+
+/* --- Kotak catatan kuning --- */
+.catatan {
+  background: #fff7e6;
+  border: 1px solid #ffd27d;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 28px;
+}
+
+/* --- Footer --- */
+.footer {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+.footer b { color: #0b6e4f; }
+.footer a { text-decoration: none; }
+
+/* --- Tombol scroll ke atas --- */
+.keatas {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 8px;
+  background: #e53935;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25);
+  display: none;
+  z-index: 99;
+}
+.keatas.tampil { display: block; }
+
+/* --- Teks berjalan --- */
+.jalan {
+  overflow: hidden;
+  white-space: nowrap;
+  background: #0b6e4f;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 12px;
+  padding: 14px 0;
+  margin: 20px 0 10px;
+}
+.jalan span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: geser 12s linear infinite;
+}
+@keyframes geser {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+/* --- Kartu pilihan di beranda --- */
+.pilih {
+  display: block;
+  text-decoration: none;
+  color: #222;
+  border: 2px solid #0a7a5c;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+.pilih small {
+  display: block;
+  font-weight: normal;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* --- Bagian lipat-buka di beranda --- */
+.lipat summary {
+  font-size: 17px;
+  font-weight: bold;
+  color: #0b6e4f;
+  margin: 28px 0 8px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lipat summary::-webkit-details-marker { display: none; }
+.lipat summary span {
+  font-size: 14px;
+  transition: transform .2s;
+}
+.lipat[open] summary span { transform: rotate(180deg); }
+
+/* --- Teks Join Sekarang bergerak bolak-balik di tengah --- */
+.lipat.gerak summary {
+  position: relative;
+  justify-content: center;
+}
+.kotak-gerak {
+  width: 60%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.kotak-gerak b {
+  display: inline-block;
+  white-space: nowrap;
+  animation: bolakBalik 6s ease-in-out infinite alternate;
+}
+@keyframes bolakBalik {
+  from { transform: translateX(0); }
+  to { transform: translateX(-45%); }
+}
+.lipat.gerak summary span {
+  position: absolute;
+  right: 0;
+}
+
+/* =========================================
+   MODE GELAP
+   ========================================= */
+html.gelap body {
+  background: #0e1512;
+  color: #e6efe9;
+}
+html.gelap .wrap {
+  background: #18211c;
+  box-shadow: 0 2px 10px rgba(0,0,0,.4);
+}
+html.gelap .sub { color: #a7b8ae; }
+html.gelap h2 { color: #3ecf8e; }
+html.gelap .dropdown {
+  background: #1e2b23;
+  border-color: #2e4a3a;
+}
+html.gelap .dropdown a,
+html.gelap .grup summary { color: #3ecf8e; }
+html.gelap .dropdown a.aktif {
+  background: #0b6e4f;
+  color: #fff;
+}
+html.gelap .pilih {
+  color: #e6efe9;
+  border-color: #1f9d74;
+  background: #1c2821;
+}
+html.gelap .pilih small { color: #a7b8ae; }
+html.gelap .lipat summary { color: #3ecf8e; }
+html.gelap img { border-color: #33463a; }
+html.gelap .catatan {
+  background: #2b2413;
+  border-color: #6b5518;
+  color: #f3e5bb;
+}
+html.gelap .footer {
+  color: #8fa398;
+  border-top-color: #2a3830;
+}
+html.gelap .footer b { color: #3ecf8e; }
