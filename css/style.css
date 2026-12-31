@@ -141,6 +141,7 @@ ul {
   border-top: 1px solid #eee;
 }
 .footer b { color: #0b6e4f; }
+.footer a { text-decoration: none; }
 
 /* --- Tombol scroll ke atas --- */
 .keatas {
@@ -184,6 +185,67 @@ ul {
   to { transform: translateX(-100%); }
 }
 
+/* --- Kartu pilihan di beranda --- */
+.pilih {
+  display: block;
+  text-decoration: none;
+  color: #222;
+  border: 2px solid #0a7a5c;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+.pilih small {
+  display: block;
+  font-weight: normal;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* --- Bagian lipat-buka di beranda --- */
+.lipat summary {
+  font-size: 17px;
+  font-weight: bold;
+  color: #0b6e4f;
+  margin: 28px 0 8px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lipat summary::-webkit-details-marker { display: none; }
+.lipat summary span {
+  font-size: 14px;
+  transition: transform .2s;
+}
+.lipat[open] summary span { transform: rotate(180deg); }
+
+/* --- Teks Join Sekarang bergerak bolak-balik di tengah --- */
+.lipat.gerak summary {
+  position: relative;
+  justify-content: center;
+}
+.kotak-gerak {
+  width: 60%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.kotak-gerak b {
+  display: inline-block;
+  white-space: nowrap;
+  animation: bolakBalik 6s ease-in-out infinite alternate;
+}
+@keyframes bolakBalik {
+  from { transform: translateX(0); }
+  to { transform: translateX(-45%); }
+}
+.lipat.gerak summary span {
+  position: absolute;
+  right: 0;
+}
+
 /* =========================================
    MODE GELAP
    ========================================= */
@@ -213,6 +275,7 @@ html.gelap .pilih {
   background: #1c2821;
 }
 html.gelap .pilih small { color: #a7b8ae; }
+html.gelap .lipat summary { color: #3ecf8e; }
 html.gelap img { border-color: #33463a; }
 html.gelap .catatan {
   background: #2b2413;
