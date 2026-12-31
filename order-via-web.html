@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cara Daftar dan Order Akun via Website</title>
+<link rel="stylesheet" href="css/style.css">
+<script>
+document.documentElement.classList.add('gelap');
+try{
+  if(localStorage.getItem('tema')==='terang'){
+    document.documentElement.classList.remove('gelap');
+  }
+}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <b>Menu Tutorial</b>
+  <div class="header-tombol">
+    <button class="tema" id="temaBtn" onclick="gantiTema()" aria-label="Mode gelap">🌙</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</div>
+
+<div class="dropdown" id="dropdown">
+  <details class="grup">
+    <summary>• Cara Order Akun SSH</summary>
+    <a href="order-via-web.html" class="aktif">- Daftar &amp; Order via Website</a>
+    <a href="order-via-telegram.html">- Order via Bot Telegram</a>
+  </details>
+  <details class="grup">
+    <summary>• HTTP Custom</summary>
+    <a href="ssh-port80.html">- Mode Proky</a>
+    <a href="slowdns-ssh.html">- Mode SSH SlowDNS</a>
+    <a href="slowdns-v2ray.html">- Mode V2Ray SlowDNS</a>
+  </details>
+  <details class="grup">
+    <summary>• DarkTunnel</summary>
+    <a href="darktunnel.html">- Mode Proxy</a>
+    <a href="darktunnel-ssl.html">- Mode SSL</a>
+    <a href="darktunnel-ws-ssl-sni.html">- Mode WS SSL SNI</a>
+  </details>
+</div>
+
+<h1>CARA DAFTAR DAN ORDER AKUN<br>VIA WEBSITE</h1>
+<p class="sub">Ikuti langkahnya urut dari Gambar 1 sampai 8</p>
+
+<details class="lipat">
+<summary>🛒 Order Akun Sekarang <span>▼</span></summary>
+<a class="pilih" href="https://atlanticserv.idgarsellz.cloud" target="_blank">🌐 Via Website<small>Order akun langsung dari website, daftar pakai nomor WhatsApp</small></a>
+<a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
+</details>
+
+<h2>Gambar 1</h2>
+<img src="image/daftarorderweb/gambar1.jpg" alt="Gambar 1">
+<p>Buka website ordernya, nanti kamu masuk ke halaman <b>Masuk</b> seperti gambar.<br>Kalau belum punya akun, jangan isi kolomnya dulu ya. Langsung klik tombol <b>Belum punya akun? Daftar</b> di bagian bawah seperti tanda panah di gambar.</p>
+
+<h2>Gambar 2</h2>
+<img src="image/daftarorderweb/gambar2.jpg" alt="Gambar 2">
+<p>Di halaman <b>Daftar</b> ini kamu cuma perlu isi 4 kolom saja, tanpa email dan tanpa Telegram:</p>
+<ul>
+  <li><b>Nama:</b> isi nama kamu, bebas</li>
+  <li><b>Nomor WhatsApp:</b> isi nomor WhatsApp kamu yang aktif, contohnya 081234567890</li>
+  <li><b>Password (min. 6 karakter):</b> buat password buat masuk website, minimal 6 karakter</li>
+  <li><b>Ulangi Password:</b> ketik ulang password yang sama persis</li>
+</ul>
+
+<h2>Gambar 3</h2>
+<img src="image/daftarorderweb/gambar3.jpg" alt="Gambar 3">
+<p>Contoh yang sudah terisi seperti di gambar. Nama, nomor WhatsApp, dan passwordnya pakai punya kamu sendiri ya, jangan pakai contoh di gambar.<br>Kalau semua kolom sudah terisi dan passwordnya sama, klik tombol biru <b>Daftar</b>.</p>
+
+<h2>Gambar 4</h2>
+<img src="image/daftarorderweb/gambar4.jpg" alt="Gambar 4">
+<p>Setelah daftar, kamu balik ke halaman <b>Masuk</b>.<br>Isi <b>Nomor WhatsApp</b> dan <b>Password</b> yang barusan kamu daftarkan, lalu klik tombol biru <b>Masuk</b> seperti tanda panah di gambar.<br>Kalau lupa password, klik tulisan <b>Lupa Password? (chat admin WhatsApp)</b> di bawah tombol Masuk.</p>
+
+<h2>Gambar 5</h2>
+<img src="image/daftarorderweb/gambar5.jpg" alt="Gambar 5">
+<p>Kalau berhasil masuk, tampilannya seperti gambar. Di atas ada nama kamu, nomor WhatsApp, dan <b>Saldo</b> kamu.<br>Buat order akun, klik tombol <b>Beli Akun</b> di kiri atas.<br>Kalau saldo kamu masih kosong atau kurang, top up dulu lewat tombol <b>Saldo / Top Up GoPay</b> di sebelahnya, baru balik lagi ke Beli Akun.</p>
+
+<h2>Gambar 6</h2>
+<img src="image/daftarorderweb/gambar6.jpg" alt="Gambar 6">
+<p>Di halaman <b>Pilih layanan</b>, klik layanan yang mau kamu beli. Pilihannya ada <b>SSH-WS</b>, <b>VMess</b>, <b>VLess</b>, dan <b>Trojan</b>.<br>Di tutorial ini contohnya kita pilih <b>SSH-WS</b>.</p>
+
+<h2>Gambar 7</h2>
+<img src="image/daftarorderweb/gambar7.jpg" alt="Gambar 7">
+<p>Selanjutnya pilih <b>durasi &amp; limit IP</b> yang kamu mau, harganya ada di sebelah kanan. Contoh di gambar pilih <b>1 Hari • 1 IP</b> seharga Rp. 500.<br>Terus isi di bawahnya:</p>
+<ul>
+  <li><b>Username:</b> buat username akunnya, 4-20 karakter, huruf kecil &amp; angka, diawali huruf. Contohnya: bebasnama</li>
+  <li><b>Password:</b> buat password akunnya, 6-32 karakter, tanpa spasi. Contohnya: bebas123</li>
+</ul>
+<p>Username dan password ini yang nanti dipakai buat connect, jadi ingat-ingat ya dan jangan pakai contoh di gambar.<br>Kalau sudah, klik tombol biru <b>Lanjut</b> seperti tanda panah di gambar.</p>
+
+<h2>Gambar 8</h2>
+<img src="image/daftarorderweb/gambar8.jpg" alt="Gambar 8">
+<p>Terakhir muncul halaman <b>Konfirmasi Pembelian</b>. Cek dulu semuanya: layanan, masa aktif, limit, username, harga, dan saldo kamu.<br>Kalau sudah yakin bener, klik tombol biru <b>Bayar</b> seperti tanda panah di gambar. Saldo kamu langsung terpotong dan akunnya langsung dibuat otomatis.<br>Akun yang sudah jadi bisa kamu lihat lagi kapan saja lewat menu <b>Cek Akun Saya</b> di beranda.</p>
+
+<div class="catatan">
+<b>Catatan:</b><br>
+Nomor WhatsApp waktu daftar pakai nomor yang aktif ya, karena itu yang dipakai buat masuk dan kalau lupa password.<br>
+Password website sama password akun itu beda. Password website buat masuk ke website order, password akun buat connect di aplikasi. Jangan sampai ketuker.<br>
+Pastikan saldo cukup sebelum klik Bayar. Kalau kurang, top up dulu lewat menu Saldo / Top Up GoPay.<br>
+Username akun harus huruf kecil semua, diawali huruf, dan tidak boleh ada spasi. Kalau ditolak, biasanya karena ada huruf besar atau sudah dipakai orang lain, ganti username lain ya.
+</div>
+
+<a href="index.html" style="display:block;text-align:center;text-decoration:none;background:#0a7a5c;color:#fff;font-weight:bold;border-radius:12px;padding:14px 16px;margin:16px 0">⬅ Kembali ke Beranda</a>
+
+<div class="footer">
+  © <script>document.write(new Date().getFullYear())</script> <a href="https://wa.me/6283896088456" target="_blank"><b>Id Garsell</b></a>. All rights reserved.
+</div>
+
+</div>
+
+<button class="keatas" id="keatas" onclick="keAtas()">⬆</button>
+
+<script>
+function toggleMenu(){
+  document.getElementById('dropdown').classList.toggle('tampil');
+}
+window.onscroll=function(){
+  document.getElementById('keatas').classList.toggle('tampil', window.scrollY>300);
+}
+function keAtas(){
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function aturIkonTema(){
+  var gelap=document.documentElement.classList.contains('gelap');
+  document.getElementById('temaBtn').textContent=gelap?'☀️':'🌙';
+}
+function gantiTema(){
+  var gelap=document.documentElement.classList.toggle('gelap');
+  try{ localStorage.setItem('tema', gelap?'gelap':'terang'); }catch(e){}
+  aturIkonTema();
+}
+aturIkonTema();
+</script>
+
+</body>
+</html>

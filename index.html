@@ -13,14 +13,6 @@ try{
   }
 }catch(e){}
 </script>
-<style>
-.pilih{display:block;text-decoration:none;color:#222;border:2px solid #0a7a5c;border-radius:12px;padding:14px 16px;margin:10px 0;font-weight:bold}
-.pilih small{display:block;font-weight:normal;color:#666;margin-top:4px}
-.grupjudul{margin-top:26px}
-.jalan{overflow:hidden;white-space:nowrap;background:#0a7a5c;color:#fff;font-weight:bold;font-size:18px;border-radius:12px;padding:14px 0;margin:20px 0 10px}
-.jalan span{display:inline-block;padding-left:100%;animation:geser 12s linear infinite}
-@keyframes geser{from{transform:translateX(0)}to{transform:translateX(-100%)}}
-</style>
 </head>
 <body>
 <div class="wrap">
@@ -34,6 +26,11 @@ try{
 </div>
 
 <div class="dropdown" id="dropdown">
+  <details class="grup">
+    <summary>• Cara Order Akun SSH</summary>
+    <a href="order-via-web.html">- Daftar &amp; Order via Website</a>
+    <a href="order-via-telegram.html">- Order via Bot Telegram</a>
+  </details>
   <details class="grup">
     <summary>• HTTP Custom</summary>
     <a href="ssh-port80.html">- Mode Proky</a>
@@ -53,12 +50,22 @@ try{
 </div>
 <p class="sub">Pilih tutorial sesuai aplikasi dan akun yang kamu pakai ya.<br>Ikuti langkahnya urut dari Gambar 1 sampai selesai, jangan ada yang dilewati.</p>
 
-<h2 class="grupjudul">HTTP Custom</h2>
+<details class="lipat">
+<summary>🛒 Order Akun Sekarang <span>▼</span></summary>
+<a class="pilih" href="https://atlanticserv.idgarsellz.cloud" target="_blank">🌐 Via Website<small>Order akun langsung dari website, daftar pakai nomor WhatsApp</small></a>
+<a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
+</details>
+
+<h2>Cara Order Akun SSH</h2>
+<a class="pilih" href="order-via-web.html">Daftar &amp; Order via Website<small>Cara daftar dan beli akun SSH lewat website</small></a>
+<a class="pilih" href="order-via-telegram.html">Order via Bot Telegram<small>Cara beli akun SSH lewat bot Telegram</small></a>
+
+<h2>HTTP Custom</h2>
 <a class="pilih" href="ssh-port80.html">Mode Proky<small>Cara Pasang akun SSH port 80 pakai payload dan bug</small></a>
 <a class="pilih" href="slowdns-ssh.html">Mode SSH SlowDNS<small>Cara Pasang akun SSH yang ada NS dan Kunci Publiknya</small></a>
 <a class="pilih" href="slowdns-v2ray.html">Mode V2Ray SlowDNS<small>Cara Pasang akun V2Ray yang ada NS dan Kunci Publiknya</small></a>
 
-<h2 class="grupjudul">DarkTunnel</h2>
+<h2>DarkTunnel</h2>
 <a class="pilih" href="darktunnel.html">Mode Proxy<small>Cara pasang akun SSH di DarkTunnel mode Proxy Port 80</small></a>
 <a class="pilih" href="darktunnel-ssl.html">Mode SSL<small>Cara pasang akun SSH di DarkTunnel mode SSL Port 443</small></a>
 <a class="pilih" href="darktunnel-ws-ssl-sni.html">Mode WS SSL SNI<small>Cara pasang akun SSH di DarkTunnel mode WS SSL SNI Port 443</small></a>
@@ -69,8 +76,14 @@ Kalau bingung akun kamu pakainya tutorial yang mana, tanya admin dulu ya, jangan
 Kalau sudah ikuti tutorial tapi tetap gagal konek, screenshot log-nya kirim ke admin.
 </div>
 
+<details class="lipat gerak">
+<summary><div class="kotak-gerak"><b>• NYARI CONFIG GRATISAN - JOIN SEKARANG •</b></div> <span>▼</span></summary>
+<a class="pilih" href="https://t.me/configuration12" target="_blank">Grup Telegram<small>✈️ Join Via Grup Telegram, Agar Tidak ketinggalan, Update config HTTP Custom &amp; DarkTunnel terbaru, dari Saya</small></a>
+<a class="pilih" href="https://whatsapp.com/channel/0029VbBI84k29752DlB8S90u" target="_blank">Saluran WhatsApp<small>Join Via Saluran WhatsApp Agar Tidak ketinggalan, Update config HTTP Custom &amp; DarkTunnel terbaru, dari Saya</small></a>
+</details>
+
 <div class="footer">
-  Powered by <b>Id Garsell</b>
+  © <script>document.write(new Date().getFullYear())</script> <a href="https://wa.me/6283896088456" target="_blank"><b>Id Garsell</b></a>. All rights reserved.
 </div>
 
 </div>
