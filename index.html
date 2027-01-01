@@ -54,13 +54,16 @@ try{
   <span>• SELAMAT DATANG DI HALAMAN TUTORIAL ID GARSELLZ &nbsp;•&nbsp;</span>
 </div>
 
-<!-- ===== JAM LIVE OTOMATIS ===== -->
+<!-- ===== JAM LIVE + NAMA OTOMATIS ===== -->
 <div style="text-align:center;margin:14px 0 6px">
-  <div id="sapa" style="font-weight:bold"></div>
+  <div style="font-weight:bold">
+    <span id="sapa"></span>
+    <button onclick="gantiNama()" title="Ganti nama" style="background:none;border:0;cursor:pointer;font-size:14px">✏️</button>
+  </div>
   <div id="jam" style="font-size:34px;font-weight:900;letter-spacing:2px;line-height:1.2">--:--:--</div>
   <div id="tanggal" style="opacity:.75"></div>
 </div>
-<!-- ===== SELESAI JAM LIVE ===== -->
+<!-- ===== SELESAI JAM LIVE + NAMA ===== -->
 
 <p class="sub">Pilih tutorial sesuai aplikasi dan akun yang kamu pakai<br>Ikuti langkahnya urut dari Gambar 1 sampai selesai, jangan ada yang dilewati.</p>
 
@@ -129,7 +132,28 @@ function gantiTema(){
 }
 aturIkonTema();
 
-// ===== JAM LIVE OTOMATIS =====
+// ===== JAM LIVE + NAMA OTOMATIS =====
+// Kalau link-nya ada ?nama=Budi, nama itu yang dipakai
+try{
+  var namaLink = new URLSearchParams(location.search).get('nama');
+  if(namaLink) localStorage.setItem('namaUser', namaLink);
+}catch(e){}
+
+function ambilNama(){
+  try{ return localStorage.getItem('namaUser') || ""; }catch(e){ return ""; }
+}
+
+function gantiNama(){
+  var nama = prompt("Nama kamu siapa?", ambilNama());
+  if(nama === null) return;
+  nama = nama.trim().slice(0, 20);
+  try{
+    if(nama) localStorage.setItem('namaUser', nama);
+    else localStorage.removeItem('namaUser');
+  }catch(e){}
+  updateJam();
+}
+
 function updateJam(){
   var sekarang = new Date();
   var jam = sekarang.getHours();
@@ -137,7 +161,8 @@ function updateJam(){
              jam < 11 ? "☀️ Selamat Pagi" :
              jam < 15 ? "🌤️ Selamat Siang" :
              jam < 19 ? "🌇 Selamat Sore" : "🌙 Selamat Malam";
-  document.getElementById('sapa').textContent = sapa;
+  var nama = ambilNama();
+  document.getElementById('sapa').textContent = nama ? sapa + ", " + nama : sapa;
   document.getElementById('jam').textContent =
     sekarang.toLocaleTimeString('id-ID', {hour12:false});
   document.getElementById('tanggal').textContent =
@@ -147,7 +172,16 @@ function updateJam(){
 }
 updateJam();
 setInterval(updateJam, 1000);
-// ===== SELESAI JAM LIVE =====
+
+// Pertama kali buka, tanya namanya sekali aja
+// Ditunda 7,6 detik biar gak nabrak popup Tahun Baru
+try{
+  if(!localStorage.getItem('namaUser') && !localStorage.getItem('sudahDitanyaNama')){
+    localStorage.setItem('sudahDitanyaNama', '1');
+    setTimeout(gantiNama, 7600);
+  }
+}catch(e){}
+// ===== SELESAI JAM LIVE + NAMA =====
 </script>
 
 <!-- ===== POPUP TAHUN BARU OTOMATIS ===== -->
