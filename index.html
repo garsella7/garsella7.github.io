@@ -32,6 +32,12 @@ try{
     <a href="order-via-telegram.html">- Order via Bot Telegram</a>
   </details>
   <details class="grup">
+    <summary>• Update Config</summary>
+    <a href="update-config.html">- Download Config Terbaru</a>
+    <a href="gantissh-hc.html">- Ganti Akun SSH di HC OLD</a>
+    <a href="gantissh-dark.html">- Ganti Akun SSH di DarkTunnel</a>
+  </details>
+  <details class="grup">
     <summary>• HTTP Custom PS</summary>
     <a href="ssh-port80.html">- Mode Proky</a>
     <a href="slowdns-ssh.html">- Mode SSH SlowDNS</a>
@@ -39,7 +45,7 @@ try{
   </details>
   <details class="grup">
     <summary>• HTTP Custom OLD</summary>
-    <a href="gantissh-hc.html">- Ganti Akunssh Config Unlock di HC OLD</a>
+    <a href="gantissh-hc.html">- Ganti Akun SSH Config Unlock di HC OLD</a>
   </details>
   <details class="grup">
     <summary>• DarkTunnel</summary>
@@ -61,6 +67,9 @@ try{
 <a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
 </details>
 
+<h2>📥 Update Config</h2>
+<a class="pilih" href="update-config.html">Download Config Terbaru<small>Config HC &amp; DarkTunnel Unlock SSH terbaru, tinggal klik</small></a>
+
 <h2>Cara Order Akun SSH</h2>
 <a class="pilih" href="order-via-web.html">Daftar &amp; Order via Website<small>Cara daftar dan beli akun SSH lewat website</small></a>
 <a class="pilih" href="order-via-telegram.html">Order via Bot Telegram<small>Cara beli akun SSH lewat bot Telegram</small></a>
@@ -71,13 +80,13 @@ try{
 <a class="pilih" href="slowdns-v2ray.html">Mode V2Ray SlowDNS<small>Cara Pasang akun V2Ray yang ada NS dan Kunci Publiknya</small></a>
 
 <h2>HTTP Custom OLD</h2>
-<a class="pilih" href="gantissh-hc.html">Ganti Akunssh<small>Cara Mengganti Akunssh Config HTTP Custom, Unlock SSH Hasil di Download</small></a>
+<a class="pilih" href="gantissh-hc.html">Ganti Akun SSH<small>Cara Mengganti Akun SSH Config HTTP Custom, Unlock SSH Hasil di Download</small></a>
 
 <h2>DarkTunnel</h2>
 <a class="pilih" href="darktunnel.html">Mode Proxy<small>Cara pasang akun SSH di DarkTunnel mode Proxy Port 80</small></a>
 <a class="pilih" href="darktunnel-ssl.html">Mode SSL<small>Cara pasang akun SSH di DarkTunnel mode SSL Port 443</small></a>
 <a class="pilih" href="darktunnel-ws-ssl-sni.html">Mode WS SSL SNI<small>Cara pasang akun SSH di DarkTunnel mode WS SSL SNI Port 443</small></a>
-<a class="pilih" href="gantissh-dark.html">Ganti Akunssh<small>Cara Mengganti Akunssh Config DarkTunnel, Unlock SSH Hasil di Download</small></a>
+<a class="pilih" href="gantissh-dark.html">Ganti Akun SSH<small>Cara Mengganti Akun SSH Config DarkTunnel, Unlock SSH Hasil di Download</small></a>
 
 <div class="catatan">
 <b>Catatan:</b><br>
@@ -120,6 +129,132 @@ function gantiTema(){
 }
 aturIkonTema();
 </script>
+
+<!-- ===== POPUP TAHUN BARU OTOMATIS ===== -->
+<div id="popupTahun" style="position:fixed;inset:0;z-index:9999;background:#050914;display:none">
+  <canvas id="layarTahun" style="display:block;width:100%;height:100%"></canvas>
+  <button onclick="tutupTahun()" style="position:absolute;right:16px;top:16px;background:#ffffff22;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px;font-weight:bold">Lewati ✕</button>
+</div>
+
+<script>
+(function(){
+  // Muncul 1x sehari aja, biar user gak keganggu tiap buka halaman
+  try{
+    var hariIni = new Date().toDateString();
+    if(localStorage.getItem("popupTahun") === hariIni) return;
+    localStorage.setItem("popupTahun", hariIni);
+  }catch(e){}
+
+  const TEAM = "Id Garsell";
+  const YEAR = String(new Date().getFullYear());
+  const popup = document.getElementById("popupTahun");
+  const canvas = document.getElementById("layarTahun");
+  const ctx = canvas.getContext("2d");
+  let W, H, titik = [], kembang = [], partikel = [], fase = "", jalan = true;
+  const mulaiPada = performance.now();
+
+  popup.style.display = "block";
+  document.body.style.overflow = "hidden";
+
+  window.tutupTahun = function(){
+    jalan = false;
+    popup.style.display = "none";
+    document.body.style.overflow = "";
+  };
+  setTimeout(tutupTahun, 7000);
+
+  function ukuran(){ W = canvas.width = innerWidth; H = canvas.height = innerHeight; }
+  ukuran();
+
+  function buatTitik(baris){
+    const lama = titik; titik = [];
+    const off = document.createElement("canvas");
+    off.width = W; off.height = H;
+    const o = off.getContext("2d");
+    o.textAlign = "center";
+    baris.forEach(b => {
+      o.font = "900 " + b.ukuran + "px Arial";
+      o.fillStyle = b.warna;
+      o.fillText(b.teks, W/2, b.y);
+    });
+    const data = o.getImageData(0,0,W,H).data;
+    const jarak = W < 600 ? 5 : 7;
+    let i = 0;
+    for(let y=0;y<H;y+=jarak) for(let x=0;x<W;x+=jarak){
+      const p = (y*W+x)*4;
+      if(data[p+3] > 128){
+        const asal = lama[i % Math.max(lama.length,1)];
+        titik.push({x:x,y:y,sx:asal?asal.sx:W/2,sy:asal?asal.sy:H*0.4,
+          warna:"rgb("+data[p]+","+data[p+1]+","+data[p+2]+")",
+          kedip:Math.random()*Math.PI*2});
+        i++;
+      }
+    }
+  }
+
+  function ledakkan(x,y){
+    const warna = ["#ffd76a","#ff6b9d","#4dd8e6","#9dff57","#c792ff","#ffffff"];
+    const c = warna[Math.floor(Math.random()*warna.length)];
+    for(let i=0;i<90;i++){
+      const s = Math.random()*Math.PI*2, v = Math.random()*4.5+1;
+      partikel.push({x:x,y:y,vx:Math.cos(s)*v,vy:Math.sin(s)*v,hidup:1,warna:c});
+    }
+  }
+
+  function tembak(){
+    kembang.push({x:W*(0.15+Math.random()*0.7),y:H,
+      targetY:H*(0.08+Math.random()*0.25),vy:-(H*0.014+Math.random()*3)});
+  }
+
+  canvas.addEventListener("pointerdown", e => ledakkan(e.clientX,e.clientY));
+
+  function animasi(t){
+    if(!jalan) return;
+    ctx.fillStyle = "rgba(5,9,20,.28)";
+    ctx.fillRect(0,0,W,H);
+
+    const detik = (t - mulaiPada)/1000;
+    let faseBaru = detik<1 ? "3" : detik<2 ? "2" : detik<3 ? "1" : "tahun";
+    if(faseBaru !== fase){
+      fase = faseBaru;
+      if(fase === "tahun"){
+        buatTitik([
+          {teks:YEAR,y:H*0.42,ukuran:Math.min(W*0.28,220),warna:"#ffd76a"},
+          {teks:"HAPPY NEW YEAR",y:H*0.55,ukuran:Math.min(W*0.075,58),warna:"#ffffff"},
+          {teks:"From "+TEAM,y:H*0.64,ukuran:Math.min(W*0.05,36),warna:"#4dd8e6"}
+        ]);
+        for(let i=0;i<8;i++) setTimeout(()=>ledakkan(W*(0.15+Math.random()*0.7),H*(0.1+Math.random()*0.25)),i*180);
+      }else{
+        buatTitik([{teks:fase,y:H*0.52,ukuran:Math.min(W*0.45,340),warna:"#ffd76a"}]);
+      }
+    }
+
+    if(Math.random() < (fase==="tahun" ? 0.035 : 0.012)) tembak();
+    kembang = kembang.filter(k=>{
+      k.y += k.vy;
+      ctx.fillStyle="#fff"; ctx.beginPath(); ctx.arc(k.x,k.y,2.5,0,7); ctx.fill();
+      if(k.y <= k.targetY){ ledakkan(k.x,k.y); return false; }
+      return true;
+    });
+    partikel = partikel.filter(p=>{
+      p.x+=p.vx; p.y+=p.vy; p.vy+=0.045; p.hidup-=0.012;
+      ctx.globalAlpha=Math.max(p.hidup,0); ctx.fillStyle=p.warna;
+      ctx.beginPath(); ctx.arc(p.x,p.y,2,0,7); ctx.fill(); ctx.globalAlpha=1;
+      return p.hidup>0;
+    });
+    titik.forEach(p=>{
+      p.sx += (p.x-p.sx)*0.09; p.sy += (p.y-p.sy)*0.09;
+      ctx.globalAlpha = 0.65 + Math.sin(t/280+p.kedip)*0.35;
+      ctx.fillStyle = p.warna; ctx.shadowColor = p.warna; ctx.shadowBlur = 8;
+      ctx.beginPath(); ctx.arc(p.sx,p.sy,2,0,7); ctx.fill();
+    });
+    ctx.globalAlpha=1; ctx.shadowBlur=0;
+    requestAnimationFrame(animasi);
+  }
+  requestAnimationFrame(animasi);
+})();
+</script>
+<!-- ===== SELESAI POPUP TAHUN BARU ===== -->
 
 </body>
 </html>
