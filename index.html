@@ -53,6 +53,15 @@ try{
 <div class="jalan">
   <span>• SELAMAT DATANG DI HALAMAN TUTORIAL ID GARSELLZ &nbsp;•&nbsp;</span>
 </div>
+
+<!-- ===== JAM LIVE OTOMATIS ===== -->
+<div style="text-align:center;margin:14px 0 6px">
+  <div id="sapa" style="font-weight:bold"></div>
+  <div id="jam" style="font-size:34px;font-weight:900;letter-spacing:2px;line-height:1.2">--:--:--</div>
+  <div id="tanggal" style="opacity:.75"></div>
+</div>
+<!-- ===== SELESAI JAM LIVE ===== -->
+
 <p class="sub">Pilih tutorial sesuai aplikasi dan akun yang kamu pakai<br>Ikuti langkahnya urut dari Gambar 1 sampai selesai, jangan ada yang dilewati.</p>
 
 <details class="lipat">
@@ -119,6 +128,26 @@ function gantiTema(){
   aturIkonTema();
 }
 aturIkonTema();
+
+// ===== JAM LIVE OTOMATIS =====
+function updateJam(){
+  var sekarang = new Date();
+  var jam = sekarang.getHours();
+  var sapa = jam < 4 ? "🌙 Selamat Malam" :
+             jam < 11 ? "☀️ Selamat Pagi" :
+             jam < 15 ? "🌤️ Selamat Siang" :
+             jam < 19 ? "🌇 Selamat Sore" : "🌙 Selamat Malam";
+  document.getElementById('sapa').textContent = sapa;
+  document.getElementById('jam').textContent =
+    sekarang.toLocaleTimeString('id-ID', {hour12:false});
+  document.getElementById('tanggal').textContent =
+    sekarang.toLocaleDateString('id-ID', {
+      weekday:'long', day:'numeric', month:'long', year:'numeric'
+    });
+}
+updateJam();
+setInterval(updateJam, 1000);
+// ===== SELESAI JAM LIVE =====
 </script>
 
 <!-- ===== POPUP TAHUN BARU OTOMATIS ===== -->
@@ -129,7 +158,6 @@ aturIkonTema();
 
 <script>
 (function(){
-  // Muncul 1x sehari aja, biar user gak keganggu tiap buka halaman
   try{
     var hariIni = new Date().toDateString();
     if(localStorage.getItem("popupTahun") === hariIni) return;
@@ -203,7 +231,6 @@ aturIkonTema();
     if(!jalan) return;
     ctx.fillStyle = "rgba(5,9,20,.28)";
     ctx.fillRect(0,0,W,H);
-
     const detik = (t - mulaiPada)/1000;
     let faseBaru = detik<1 ? "3" : detik<2 ? "2" : detik<3 ? "1" : "tahun";
     if(faseBaru !== fase){
@@ -219,7 +246,6 @@ aturIkonTema();
         buatTitik([{teks:fase,y:H*0.52,ukuran:Math.min(W*0.45,340),warna:"#ffd76a"}]);
       }
     }
-
     if(Math.random() < (fase==="tahun" ? 0.035 : 0.012)) tembak();
     kembang = kembang.filter(k=>{
       k.y += k.vy;
