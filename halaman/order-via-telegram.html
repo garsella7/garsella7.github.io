@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cara Order Akun SSH via Bot Telegram</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>
+document.documentElement.classList.add('gelap');
+try{
+  if(localStorage.getItem('tema')==='terang'){
+    document.documentElement.classList.remove('gelap');
+  }
+}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <a href="../index.html" style="color:inherit;text-decoration:none"><b>Menu Tutorial</b></a>
+  <div class="header-tombol">
+    <button class="tema" id="temaBtn" onclick="gantiTema()" aria-label="Mode gelap">🌙</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</div>
+
+<div class="dropdown" id="dropdown">
+  <details class="grup">
+    <summary>• Cara Order Akun SSH</summary>
+    <a href="../halaman/order-via-web.html">- Daftar &amp; Order via Website</a>
+    <a href="../halaman/order-via-telegram.html" class="aktif">- Order via Bot Telegram</a>
+  </details>
+  <details class="grup">
+    <summary>• HTTP Custom PS</summary>
+    <a href="../halaman/ssh-port80.html">- Mode Proky</a>
+    <a href="../halaman/slowdns-ssh.html">- Mode SSH SlowDNS</a>
+    <a href="../halaman/slowdns-v2ray.html">- Mode V2Ray SlowDNS</a>
+  </details>
+  <details class="grup">
+    <summary>• HTTP Custom OLD</summary>
+    <a href="../halaman/gantissh-hc.html">- Ganti Akunssh Config Unlock di HC OLD</a>
+  </details>
+  <details class="grup">
+    <summary>• DarkTunnel</summary>
+    <a href="../halaman/darktunnel.html">- Mode Proxy</a>
+    <a href="../halaman/darktunnel-ssl.html">- Mode SSL</a>
+    <a href="../halaman/darktunnel-ws-ssl-sni.html">- Mode WS SSL SNI</a>
+    <a href="../halaman/gantissh-dark.html">- Ganti Akun SSH Config Unlock</a>
+  </details>
+</div>
+
+<h1>CARA ORDER AKUN SSH<br>VIA BOT TELEGRAM</h1>
+<p class="sub">Ikuti langkahnya urut dari Gambar 1 sampai 7</p>
+
+<details class="lipat">
+<summary>🛒 Order Akun Sekarang <span>▼</span></summary>
+<a class="pilih" href="https://atlanticserv.idgarsellz.cloud" target="_blank">🌐 Via Website<small>Order akun langsung dari website, daftar pakai nomor WhatsApp</small></a>
+<a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
+</details>
+
+<h2>Gambar 1</h2>
+<img src="../image/orderbot/gambar1.jpg" alt="Gambar 1">
+<p>Buka bot Telegram <b>Atlantic Server</b>, lalu ketik <b>/start</b> sampai muncul menu utama seperti gambar.<br>Di menu utama itu kelihatan nama kamu, ID, dan <b>Saldo</b> kamu. Buat order akun, klik tombol <b>🛒 Beli Akun</b> di kiri bawah seperti tanda panah di gambar.<br>Kalau saldo kamu masih kosong atau kurang, top up dulu lewat tombol <b>💰 Saldo Gopay</b> di sebelahnya, baru balik lagi ke Beli Akun.</p>
+
+<h2>Gambar 2</h2>
+<img src="../image/orderbot/gambar2.jpg" alt="Gambar 2">
+<p>Bot akan balas <b>🛒 Pilih layanan:</b> seperti gambar.<br>Klik layanan yang mau kamu beli. Pilihannya ada <b>SSH-WS</b>, <b>VMess</b>, <b>VLess</b>, dan <b>Trojan</b>.<br>Di tutorial ini contohnya kita pilih <b>SSH-WS</b>.</p>
+
+<h2>Gambar 3</h2>
+<img src="../image/orderbot/gambar3.jpg" alt="Gambar 3">
+<p>Selanjutnya bot minta <b>Pilih durasi &amp; limit IP:</b><br>Klik paket yang kamu mau, harganya sudah ada di tombolnya. Contoh di gambar pilih <b>1 Hari • 1 IP — Rp. 500</b> seperti tanda panah.<br>Limit IP itu jumlah perangkat yang bisa pakai akunnya barengan. Kalau cuma buat HP sendiri, 1 IP sudah cukup.</p>
+
+<h2>Gambar 4</h2>
+<img src="../image/orderbot/gambar4.jpg" alt="Gambar 4">
+<p> Muncul <b>Konfirmasi Pembelian</b>. Cek dulu semuanya: layanan, masa aktif, limit, harga, dan saldo kamu.<br>Kalau sudah yakin bener, klik tombol <b>✅ Bayar</b> seperti tanda panah di gambar. Saldo kamu langsung terpotong sesuai harga paketnya.<br>Kalau masih ragu, klik <b>Kembali</b> buat ganti paket, atau <b>🏠 Menu Utama</b> buat batalin.</p>
+
+<h2>Gambar 5</h2>
+<img src="../image/orderbot/gambar5.jpg" alt="Gambar 5">
+<p>Setelah bayar, bot minta kamu buat username dan password akunnya. Ketik langsung di kolom pesan, satu-satu:</p>
+<ul>
+  <li><b>Masukkan Username:</b> 4-20 karakter, huruf kecil semua, boleh angka, garis bawah, dan strip. Contohnya: bebasnama</li>
+  <li><b>Masukkan Password:</b> minimal 6 karakter, tanpa spasi. Contohnya: bebas123</li>
+</ul>
+<p>Username dan password ini yang nanti dipakai buat connect, jadi ingat-ingat ya dan jangan pakai contoh di gambar.<br>Kalau mau batalin di tengah jalan, ketik <b>/batal</b> atau klik tombol <b>❌ BATAL</b>.<br>Habis password terkirim, bot balas <b>⏳ Memproses pesanan...</b> Tunggu sebentar saja, jangan klik apa-apa dulu.</p>
+
+<h2>Gambar 6</h2>
+<img src="../image/orderbot/gambar6.jpg" alt="Gambar 6">
+<p>Kalau berhasil, bot kirim <b>✅ Account Created Successfully</b> seperti gambar. Isinya lengkap:</p>
+<ul>
+  <li><b>Detail akun:</b> layanan, username, password, domain, tanggal expired, limit, dan kuota</li>
+  <li><b>Port Koneksi:</b> port SSH Direct, SSH-SSL, SSH-WS nTLS, dan SSH-WS TLS</li>
+  <li><b>Payload WS:</b> payload WebSocket buat mode WS</li>
+  <li><b>Salin Akun Cepat:</b> format siap tempel Port 80 dan Port 443</li>
+  <li><b>SlowDNS:</b> NameServer, PUB Key, dan DNS</li>
+</ul>
+<p>Tinggal klik <b>SALIN KODE</b> di bagian yang kamu butuhkan, terus tempel ke aplikasi sesuai tutorial pasang akunnya.</p>
+
+<h2>Gambar 7</h2>
+<img src="../image/orderbot/gambar7.jpg" alt="Gambar 7">
+<p>Geser ke bawah, di bagian akhir ada <b>Masa Aktif</b> akun kamu: aktif berapa hari, dibuat kapan, dan berakhir kapan. Ada juga link <b>Tutorial Pasang Akun</b> kalau kamu belum tahu cara pasangnya.<br>Akun yang sudah jadi bisa kamu lihat lagi kapan saja lewat tombol <b>👤 Cek Akun Saya</b>.<br>Nanti kalau akunnya mau expired, bot juga ngingetin otomatis seperti pesan di bawah gambar. Tinggal klik <b>🔄 Renew Akun ini</b> buat perpanjang, tidak perlu bikin akun baru.</p>
+
+<div class="catatan">
+<b>Catatan:</b><br>
+Pastikan saldo cukup sebelum klik Bayar. Kalau kurang, top up dulu lewat menu Saldo Gopay.<br>
+Username harus huruf kecil semua dan tidak boleh ada spasi. Kalau ditolak, biasanya karena ada huruf besar atau sudah dipakai orang lain, ganti username lain ya.<br>
+Jangan pakai username dan password contoh di gambar, buat punya kamu sendiri.<br>
+Simpan baik-baik pesan detail akun dari bot, jangan dihapus. Kalau kehapus, cek lagi lewat menu Cek Akun Saya.
+</div>
+
+<a href="../index.html" style="display:block;text-align:center;text-decoration:none;background:#0a7a5c;color:#fff;font-weight:bold;border-radius:12px;padding:14px 16px;margin:16px 0">⬅ Kembali ke Beranda</a>
+
+<div class="footer">
+  © <script>document.write(new Date().getFullYear())</script> <a href="https://wa.me/6283896088456" target="_blank"><b>Id Garsell</b></a>. All rights reserved.
+</div>
+
+</div>
+
+<button class="keatas" id="keatas" onclick="keAtas()">⬆</button>
+
+<script>
+function toggleMenu(){
+  document.getElementById('dropdown').classList.toggle('tampil');
+}
+window.onscroll=function(){
+  document.getElementById('keatas').classList.toggle('tampil', window.scrollY>300);
+}
+function keAtas(){
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function aturIkonTema(){
+  var gelap=document.documentElement.classList.contains('gelap');
+  document.getElementById('temaBtn').textContent=gelap?'☀️':'🌙';
+}
+function gantiTema(){
+  var gelap=document.documentElement.classList.toggle('gelap');
+  try{ localStorage.setItem('tema', gelap?'gelap':'terang'); }catch(e){}
+  aturIkonTema();
+}
+aturIkonTema();
+</script>
+
+</body>
+</html>

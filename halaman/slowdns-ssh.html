@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cara Pasang Akun SSH SlowDNS di HTTP Custom</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>
+document.documentElement.classList.add('gelap');
+try{
+  if(localStorage.getItem('tema')==='terang'){
+    document.documentElement.classList.remove('gelap');
+  }
+}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <a href="../index.html" style="color:inherit;text-decoration:none"><b>Menu Tutorial</b></a>
+  <div class="header-tombol">
+    <button class="tema" id="temaBtn" onclick="gantiTema()" aria-label="Mode gelap">🌙</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</div>
+
+<div class="dropdown" id="dropdown">
+  <details class="grup">
+    <summary>• Cara Order Akun SSH</summary>
+    <a href="../halaman/order-via-web.html">- Daftar &amp; Order via Website</a>
+    <a href="../halaman/order-via-telegram.html">- Order via Bot Telegram</a>
+    </details>
+  <details class="grup">
+    <summary>• HTTP Custom PS</summary>
+    <a href="../halaman/ssh-port80.html">- Mode Proky</a>
+    <a href="../halaman/slowdns-ssh.html" class="aktif">- Mode SSH SlowDNS</a>
+    <a href="../halaman/slowdns-v2ray.html">- Mode V2Ray SlowDNS</a>
+  </details>
+  <details class="grup">
+    <summary>• HTTP Custom OLD</summary>
+    <a href="../halaman/gantissh-hc.html">- Ganti Akunssh Config Unlock di HC OLD</a>
+  </details>
+  <details class="grup">
+    <summary>• DarkTunnel</summary>
+    <a href="../halaman/darktunnel.html">- Mode Proxy</a>
+    <a href="../halaman/darktunnel-ssl.html">- Mode SSL</a>
+    <a href="../halaman/darktunnel-ws-ssl-sni.html">- Mode WS SSL SNI</a>
+    <a href="../halaman/gantissh-dark.html">- Ganti Akun SSH Config Unlock</a>
+  </details>
+</div>
+
+<h1>CARA PASANG AKUN SSH SLOWDNS<br>DI HTTP CUSTOM</h1>
+<p class="sub">Ikuti langkahnya urut dari Gambar 1 sampai 10</p>
+
+<details class="lipat">
+<summary>🛒 Order Akun Sekarang <span>▼</span></summary>
+<a class="pilih" href="https://atlanticserv.idgarsellz.cloud" target="_blank">🌐 Via Website<small>Order akun langsung dari website, daftar pakai nomor WhatsApp</small></a>
+<a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
+</details>
+
+<h2>Gambar 1</h2>
+<img src="../image/slowdnsmodessh/gambar1.jpg" alt="Gambar 1">
+<p>Buka aplikasi HTTP Custom versi terbaru.<br>Di halaman utama, pada bagian <b>Koneksi utama</b> klik <b>SSH</b>.</p>
+
+<h2>Gambar 2</h2>
+<img src="../image/slowdnsmodessh/gambar2.jpg" alt="Gambar 2">
+<p>Kalau sudah muncul tulisan <b>Tunnel tunggal ✓ SSH</b>, klik <b>Lihat</b> di sebelah kanan.</p>
+
+<h2>Gambar 3</h2>
+<img src="../image/slowdnsmodessh/gambar3.jpg" alt="Gambar 3">
+<p>Di bagian <b>Mode</b> pilih <b>Standard</b>, jangan diubah.<br>Di bagian <b>Metode</b> klik <b>SlowDNS</b>.</p>
+
+<h2>Gambar 4</h2>
+<img src="../image/slowdnsmodessh/gambar4.jpg" alt="Gambar 4">
+<p>Akan muncul kolom SlowDNS, isi seperti ini:</p>
+<ul>
+  <li><b>Type:</b> biarkan Otomatis</li>
+  <li><b>DNS:</b> isi 1.1.1.1</li>
+  <li><b>NS (Nameserver):</b> isi NS yang dikasih admin</li>
+  <li><b>Kunci publik:</b> isi kunci publik yang dikasih admin</li>
+</ul>
+<p>Copy paste aja biar tidak salah ketik, jangan sampai ada spasi di depan / belakang.</p>
+
+<h2>Gambar 5</h2>
+<img src="../image/slowdnsmodessh/gambar5.jpg" alt="Gambar 5">
+<p>Geser ke bawah ke bagian <b>Akun</b>, ini yang akan diisi:</p>
+<ul>
+  <li>SSH Host:Port</li>
+  <li>Nama pengguna SSH</li>
+  <li>Kata sandi SSH</li>
+</ul>
+<p>Isinya sesuai akun yang dikasih admin ya.</p>
+
+<h2>Gambar 6</h2>
+<img src="../image/slowdnsmodessh/gambar6.jpg" alt="Gambar 6">
+<p>Contoh yang sudah terisi seperti di gambar.<br>Cek lagi satu-satu: DNS, NS, Kunci publik, Host, Username, dan Password jangan sampai ada yang kosong atau salah.<br>Kalau sudah yakin bener, klik tombol <b>+</b> di pojok kanan bawah.</p>
+
+<h2>Gambar 7</h2>
+<img src="../image/slowdnsmodessh/gambar7.jpg" alt="Gambar 7">
+<p>Klik <b>Tambah ke profil</b>.<br>Kalau mau langsung konek tanpa simpan, klik <b>Mulai</b>.</p>
+
+<h2>Gambar 8</h2>
+<img src="../image/slowdnsmodessh/gambar8.jpg" alt="Gambar 8">
+<p>Kasih nama profil bebas, contoh: <b>SlowDNS Mode SSH</b><br>Lalu klik <b>Simpan</b>.</p>
+
+<h2>Gambar 9</h2>
+<img src="../image/slowdnsmodessh/gambar9.jpg" alt="Gambar 9">
+<p>Profil yang tadi disimpan akan muncul di menu <b>Profil</b>.<br>Klik profilnya 1x sampai terpilih / warnanya berubah, lanjut ke gambar berikutnya.</p>
+
+<h2>Gambar 10</h2>
+<img src="../image/slowdnsmodessh/gambar10.jpg" alt="Gambar 10">
+<p>Kalau profil sudah terpilih, klik tombol <b>Play</b> di pojok kanan bawah seperti tanda panah di gambar.<br>Tunggu sampai statusnya <b>Terhubung</b>, baru dipakai internetan.<br>Buat berhenti, klik tombol yang sama sekali lagi.</p>
+
+<div class="catatan">
+<b>Catatan:</b><br>
+SlowDNS koneknya memang agak lama, tunggu 10-30 detik, jangan klik Play berkali-kali.<br>
+Kalau gagal, cek lagi NS dan Kunci publiknya, biasanya salah copy / kepotong.
+</div>
+
+<a href="../index.html" style="display:block;text-align:center;text-decoration:none;background:#0a7a5c;color:#fff;font-weight:bold;border-radius:12px;padding:14px 16px;margin:16px 0">⬅ Kembali ke Beranda</a>
+
+<div class="footer">
+  © <script>document.write(new Date().getFullYear())</script> <a href="https://wa.me/6283896088456" target="_blank"><b>Id Garsell</b></a>. All rights reserved.
+</div>
+
+</div>
+
+<button class="keatas" id="keatas" onclick="keAtas()">⬆</button>
+
+<script>
+function toggleMenu(){
+  document.getElementById('dropdown').classList.toggle('tampil');
+}
+function toggleSub(id){
+  document.getElementById(id).classList.toggle('tampil');
+}
+window.onscroll=function(){
+  document.getElementById('keatas').classList.toggle('tampil', window.scrollY>300);
+}
+function keAtas(){
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function aturIkonTema(){
+  var gelap=document.documentElement.classList.contains('gelap');
+  document.getElementById('temaBtn').textContent=gelap?'☀️':'🌙';
+}
+function gantiTema(){
+  var gelap=document.documentElement.classList.toggle('gelap');
+  try{ localStorage.setItem('tema', gelap?'gelap':'terang'); }catch(e){}
+  aturIkonTema();
+}
+aturIkonTema();
+</script>
+
+</body>
+</html>

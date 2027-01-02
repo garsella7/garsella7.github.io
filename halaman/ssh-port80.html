@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cara Pasang Akun SSH Port 80 di HTTP Custom</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>
+document.documentElement.classList.add('gelap');
+try{
+  if(localStorage.getItem('tema')==='terang'){
+    document.documentElement.classList.remove('gelap');
+  }
+}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <a href="../index.html" style="color:inherit;text-decoration:none"><b>Menu Tutorial</b></a>
+  <div class="header-tombol">
+    <button class="tema" id="temaBtn" onclick="gantiTema()" aria-label="Mode gelap">🌙</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</div>
+
+<div class="dropdown" id="dropdown">
+  <details class="grup">
+    <summary>• Cara Order Akun SSH</summary>
+    <a href="../halaman/order-via-web.html">- Daftar &amp; Order via Website</a>
+    <a href="../halaman/order-via-telegram.html">- Order via Bot Telegram</a>
+    </details>
+<details class="grup">
+    <summary>• HTTP Custom PS</summary>
+    <a href="../halaman/ssh-port80.html" class="aktif">- Mode Proky</a>
+    <a href="../halaman/slowdns-ssh.html">- Mode SSH SlowDNS</a>
+    <a href="../halaman/slowdns-v2ray.html">- Mode V2Ray SlowDNS</a>
+  </details>
+  <details class="grup">
+    <summary>• HTTP Custom OLD</summary>
+    <a href="../halaman/gantissh-hc.html">- Ganti Akunssh Config Unlock di HC OLD</a>
+  </details>
+  <details class="grup">
+    <summary>• DarkTunnel</summary>
+    <a href="../halaman/darktunnel.html">- Mode Proxy</a>
+    <a href="../halaman/darktunnel-ssl.html">- Mode SSL</a>
+    <a href="../halaman/darktunnel-ws-ssl-sni.html">- Mode WS SSL SNI</a>
+    <a href="../halaman/gantissh-dark.html">- Ganti Akun SSH Config Unlock</a>
+  </details>
+</div>
+
+<h1>CARA PASANG AKUN SSH PORT 80<br>DI HTTP CUSTOM</h1>
+<p class="sub">Ikuti langkahnya urut dari Gambar 1 sampai 13</p>
+
+<details class="lipat">
+<summary>🛒 Order Akun Sekarang <span>▼</span></summary>
+<a class="pilih" href="https://atlanticserv.idgarsellz.cloud" target="_blank">🌐 Via Website<small>Order akun langsung dari website, daftar pakai nomor WhatsApp</small></a>
+<a class="pilih" href="https://t.me/idgarsellz_bot" target="_blank">🤖 Via Bot Telegram<small>Order akun langsung dari bot Telegram @idgarsellz_bot</small></a>
+</details>
+
+<h2>Gambar 1</h2>
+<img src="../image/hcsshport80/gambar1.jpg" alt="Gambar 1">
+<p>Download / update dulu aplikasi <b>HTTP Custom - AIO Tunnel VPN</b> versi terbaru di Play Store.<br>Kalau sudah versi terbaru, klik <b>Buka</b> seperti tanda panah di gambar.</p>
+
+<h2>Gambar 2</h2>
+<img src="../image/hcsshport80/gambar2.jpg" alt="Gambar 2">
+<p>Di halaman utama, pada bagian <b>Koneksi utama</b> klik <b>SSH</b>.</p>
+
+<h2>Gambar 3</h2>
+<img src="../image/hcsshport80/gambar3.jpg" alt="Gambar 3">
+<p>Kalau sudah muncul tulisan <b>Tunnel tunggal ✓ SSH</b>, klik <b>Lihat</b> di sebelah kanan.</p>
+
+<h2>Gambar 4</h2>
+<img src="../image/hcsshport80/gambar4.jpg" alt="Gambar 4">
+<p>Di bagian <b>Mode</b> biarkan saja, jangan diubah.<br>Di bagian <b>Metode</b> klik <b>Payload</b> seperti tanda panah di gambar.</p>
+
+<h2>Gambar 5</h2>
+<img src="../image/hcsshport80/gambar5.jpg" alt="Gambar 5">
+<p>Akan muncul kolom seperti ini, ini tampilan <b>sebelum diisi</b>:</p>
+<ul>
+  <li>Payload kustom</li>
+  <li>Proxy jarak jauh</li>
+  <li>SSH Host:Port</li>
+  <li>Nama pengguna SSH</li>
+  <li>Kata sandi SSH</li>
+</ul>
+<p>Isinya sesuai akun dan bug yang dikasih admin ya, lanjut ke gambar berikutnya.</p>
+
+<h2>Gambar 6</h2>
+<img src="../image/hcsshport80/gambar6.jpg" alt="Gambar 6">
+<p>Contoh yang sudah terisi seperti di gambar, ini tampilan <b>sesudah diisi</b>:</p>
+<ul>
+  <li><b>Payload kustom:</b> isi payload dari admin, contohnya<br>
+  GET / [protocol][crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]</li>
+  <li><b>Proxy jarak jauh:</b> isi bug/proxy dari admin ditambah <b>:80</b> di belakangnya, contoh: bugkamu:80</li>
+  <li><b>SSH Host:Port:</b> isi host akun kamu ditambah <b>:80</b>, contoh: atlantic.idgarsellz.cloud:80</li>
+  <li><b>Nama pengguna SSH:</b> isi username akun kamu</li>
+  <li><b>Kata sandi SSH:</b> isi password akun kamu</li>
+</ul>
+<p>Copy paste aja biar tidak salah ketik, jangan sampai ada spasi di depan / belakang.<br>Cek lagi satu-satu, jangan sampai ada yang kosong. Kalau sudah yakin bener, klik tombol <b>+</b> di pojok kanan bawah.</p>
+
+<h2>Gambar 7</h2>
+<img src="../image/hcsshport80/gambar7.jpg" alt="Gambar 7">
+<p>Klik <b>Tambah ke profil</b> seperti tanda panah di gambar.<br>Kalau mau langsung konek tanpa simpan, klik <b>Mulai</b>.</p>
+
+<h2>Gambar 8</h2>
+<img src="../image/hcsshport80/gambar8.jpg" alt="Gambar 8">
+<p>Kasih nama profil bebas, contoh: <b>Axis XL Opok Mode SSH</b><br>Lalu klik <b>Simpan</b>.</p>
+
+<h2>Gambar 9</h2>
+<img src="../image/hcsshport80/gambar9.jpg" alt="Gambar 9">
+<p>Kalau muncul tulisan hijau <b>Profil berhasil disimpan</b>, berarti profilnya sudah kesimpan.<br>Klik menu <b>Profil</b> di bawah seperti tanda panah di gambar.</p>
+
+<h2>Gambar 10</h2>
+<img src="../image/hcsshport80/gambar10.jpg" alt="Gambar 10">
+<p>Profil yang tadi disimpan akan muncul di sini, contohnya <b>Axis XL Opok Mode SSH</b>.<br>Klik profilnya 1x seperti tanda panah di gambar sampai terpilih / warnanya berubah.</p>
+
+<h2>Gambar 11</h2>
+<img src="../image/hcsshport80/gambar11.jpg" alt="Gambar 11">
+<p>Kalau profil sudah terpilih, klik tombol <b>Play</b> di pojok kanan bawah seperti tanda panah di gambar buat mulai konek.</p>
+
+<h2>Gambar 12</h2>
+<img src="../image/hcsshport80/gambar12.jpg" alt="Gambar 12">
+<p>Kalau sudah konek akan muncul tulisan hijau <b>Selamat berselancar</b> dan timernya jalan.<br>Buat lihat proses koneknya, klik menu <b>Log</b> di atas seperti tanda panah di gambar.<br>Buat berhenti / disconnect, klik tombol merah di pojok kanan bawah.</p>
+
+<h2>Gambar 13</h2>
+<img src="../image/hcsshport80/gambar13.jpg" alt="Gambar 13">
+<p>Di Log, tanda koneknya berhasil itu muncul tulisan:<br>
+<b>HTTP/1.1 101 Switching Protocols</b><br>
+<b>Profiles: Berhasil terhubung</b><br>
+<b>Selamat berselancar</b><br>
+Kalau sudah muncul seperti di gambar, berarti akunnya sudah konek dan siap dipakai internetan.<br>
+Kalau log-nya berhenti / muncul tulisan merah gagal, screenshot log-nya kirim ke admin ya.</p>
+
+<div class="catatan">
+<b>Catatan:</b><br>
+Port-nya wajib <b>80</b>, di Proxy jarak jauh dan di SSH Host:Port dua-duanya pakai :80.<br>
+Kalau gagal konek, cek lagi payload dan bug/proxy-nya, biasanya salah copy / bug-nya sudah tidak work, minta bug terbaru ke admin.<br>
+Jangan klik Play berkali-kali, tunggu dulu sampai prosesnya selesai.
+</div>
+
+<a href="../index.html" style="display:block;text-align:center;text-decoration:none;background:#0a7a5c;color:#fff;font-weight:bold;border-radius:12px;padding:14px 16px;margin:16px 0">⬅ Kembali ke Beranda</a>
+
+<div class="footer">
+  © <script>document.write(new Date().getFullYear())</script> <a href="https://wa.me/6283896088456" target="_blank"><b>Id Garsell</b></a>. All rights reserved.
+</div>
+
+</div>
+
+<button class="keatas" id="keatas" onclick="keAtas()">⬆</button>
+
+<script>
+function toggleMenu(){
+  document.getElementById('dropdown').classList.toggle('tampil');
+}
+function toggleSub(id){
+  document.getElementById(id).classList.toggle('tampil');
+}
+window.onscroll=function(){
+  document.getElementById('keatas').classList.toggle('tampil', window.scrollY>300);
+}
+function keAtas(){
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function aturIkonTema(){
+  var gelap=document.documentElement.classList.contains('gelap');
+  document.getElementById('temaBtn').textContent=gelap?'☀️':'🌙';
+}
+function gantiTema(){
+  var gelap=document.documentElement.classList.toggle('gelap');
+  try{ localStorage.setItem('tema', gelap?'gelap':'terang'); }catch(e){}
+  aturIkonTema();
+}
+aturIkonTema();
+</script>
+
+</body>
+</html>
